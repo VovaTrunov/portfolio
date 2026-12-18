@@ -25,6 +25,11 @@ export const Home = styled.main`
     grid-template-rows: repeat(6, 1fr);
   }
 
+  @media (min-width: 1024px) and (max-height: 860px) {
+    height: auto;
+    min-height: 100dvh;
+  }
+
   @media (min-width: 640px) and (max-width: 1023px) {
     grid-template-areas:
       "hero hero hero hero hero experience experience experience"
@@ -33,13 +38,14 @@ export const Home = styled.main`
       "techstack techstack techstack techstack project2 project2 project2 project2"
       "timeline timeline timeline social project2 project2 project2 project2"
       "timeline timeline timeline social project2 project2 project2 project2"
+      "timeline timeline timeline social project2 project2 project2 project2"
       "location location location testimonials testimonials testimonials testimonials testimonials"
       "languages languages languages testimonials testimonials testimonials testimonials testimonials"
       "project1 project1 project1 project1 project1 project1 project1 project1"
       "project1 project1 project1 project1 project1 project1 project1 project1"
       "project1 project1 project1 project1 project1 project1 project1 project1";
     grid-template-columns: repeat(8, 1fr);
-    grid-template-rows: repeat(10, 100px);
+    grid-template-rows: repeat(12, 100px);
   }
 
   @media (max-width: 639px) {
@@ -58,6 +64,7 @@ export const Home = styled.main`
       "timeline timeline timeline social"
       "timeline timeline timeline social"
       "timeline timeline timeline social"
+      "timeline timeline timeline social"
       "project1 project1 project1 project1"
       "project1 project1 project1 project1"
       "project1 project1 project1 project1"
@@ -70,6 +77,6 @@ export const Home = styled.main`
       "testimonials testimonials testimonials testimonials"
       "testimonials testimonials testimonials testimonials";
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(23, 80px);
+    grid-template-rows: repeat(24, 80px);
   }
 `;
