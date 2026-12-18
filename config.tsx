@@ -91,9 +91,16 @@ export const TIMELINE: TTimelineEntry[] = [
   },
   {
     yearStart: 2025,
+    yearEnd: 2026,
     title: "The Mind Company",
     description: "Sr. Front-end Engineer",
     url: "https://themindcompany.com/",
+  },
+  {
+    yearStart: 2026,
+    title: "Engine",
+    description: "Sr. Software Engineer",
+    url: "https://engine.com/",
   },
 ];
 

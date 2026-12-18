@@ -30,7 +30,7 @@ const Social: React.FC = () => {
           className="w-10 h-10 opacity-30 transition-[opacity] duration-500 hover:opacity-100"
         >
           <a
-            href="https://www.linkedin.com/in/volodymyr-trunov/"
+            href="https://www.linkedin.com/in/vtrunov/"
             target="_blank"
           >
             <Image

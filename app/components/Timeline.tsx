@@ -4,11 +4,12 @@ import AnimatedCard from "./AnimatedCard";
 
 const Timeline: React.FC = () => {
   const timelineDom = TIMELINE.map((timeline, index) => {
-    const dotStyles = [
-      "bg-orange top-4",
-      "bg-orange top-0",
-      "bg-box border-2 border-orange top-0",
-    ];
+    const isCurrent = index === TIMELINE.length - 1;
+    const dotStyle = isCurrent
+      ? "bg-box border-2 border-orange top-0"
+      : index === 0
+        ? "bg-orange top-2"
+        : "bg-orange top-0";
 
     const titleContent = (
       <span className="inline-flex items-center gap-1 group/link">
@@ -43,9 +44,9 @@ const Timeline: React.FC = () => {
     return (
       <div
         key={timeline.title}
-        className="ml-10 pl-5 pb-4 first:pt-4 last:border-white/20 last:border-dashed border-l-2 relative grow"
+        className="ml-10 pl-5 first:pt-2 last:border-white/20 last:border-dashed border-l-2 relative grow"
       >
-        <p className="text-[10px] font-medium text-textGray">
+        <p className="text-[10px] font-medium leading-none text-textGray">
           {timeline.yearStart}
           {timeline.yearEnd ? `- ${timeline.yearEnd}` : ""}
         </p>
@@ -61,10 +62,12 @@ const Timeline: React.FC = () => {
         ) : (
           <p>{titleContent}</p>
         )}
-        <p className="text-[11px] text-textGray">{timeline.description}</p>
+        <p className="mt-0.5 text-[11px] leading-none text-textGray">
+          {timeline.description}
+        </p>
         <span
           className={cn([
-            dotStyles[index],
+            dotStyle,
             "w-[10px] h-[10px] absolute rounded-full -left-1 -translate-x-[2px]",
           ])}
         />
